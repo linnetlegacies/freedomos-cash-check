@@ -1,8 +1,8 @@
 {
   "name": "freedomos-cash-check",
-  "displayName": "Cash Check: Which Business Runs Out First",
-  "version": "1.0.0",
-  "description": "Which of your businesses runs out of cash first, in which month, and can another one cover it? Type three rough numbers for each business and get a six-month answer. Then check if a hire, a big bill or an owner's draw fits. No bank connection, no account, any currency.",
+  "displayName": "Cash Flow Check: Which Business Runs Out First",
+  "version": "1.1.0",
+  "description": "See which of your businesses runs out of cash first, in which month, and whether another can cover it. A free six-month cash flow estimate and runway check for owners of one or multiple businesses, from rough numbers you type. Then test if you can afford a hire, a big bill or an owner's draw. A quick first look, not a replacement for your books. No bank connection, no account, any currency.",
   "author": {
     "name": "FreedomOS",
     "url": "https://getfreedomos.com"
