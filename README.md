@@ -1,4 +1,4 @@
-# Cash Check: Which Business Runs Out First
+# Cash Flow Check: Which Business Runs Out First
 
 You add up your bank balances and the total looks fine. Meanwhile, one business is two months from empty.
 
@@ -35,4 +35,4 @@ FreedomOS, made by Linnet Legacies. This plugin is free and does not need a Free
 
 FreedomOS is also a paid product that shows real balances for each business, so you do not retype them. Its bank connection works with US bank accounts only. [See how it works](https://getfreedomos.com/p/freedomos/see-cash-flow-across-businesses?utm_source=claude_plugin&utm_medium=directory).
 
-Questions: support@linnetlegacies.com. [Privacy policy](https://getfreedomos.com/privacy-policy).
+Questions: [contact us](https://getfreedomos.com/contact) or support@linnetlegacies.com. [Privacy policy](https://getfreedomos.com/privacy-policy).
