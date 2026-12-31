@@ -1,4 +1,4 @@
-# Cash Flow Check: Which Business Runs Out First
+# Cash Check: Which Business Runs Out First
 
 You add up your bank balances and the total looks fine. Meanwhile, one business is two months from empty.
 
